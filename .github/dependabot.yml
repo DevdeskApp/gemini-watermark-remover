@@ -1,0 +1,11 @@
+# Dependabot opens its pull requests against master, like every other change.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: master
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']
